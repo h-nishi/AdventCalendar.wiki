@@ -1,7 +1,7 @@
 # APIの分割を考える  
   
 こんにちは。西です。  
-Advent calendar 5日目(二人目)の投稿です。  
+ビッグローブ光チーム　Advent calendar 5日目(二人目)の投稿です。  
   
 ２日目(一人目)のドッピーから何のリンクもないけど、繋いでますよ。  
 doilux [Elixirメモ](http://qiita.com/doilux/items/1a9a1f86383afd4f930b)
